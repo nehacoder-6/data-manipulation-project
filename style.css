@@ -1,0 +1,46 @@
+.bulb-img {
+    width: 160px;
+}
+
+.cat-img {
+    width: 230px;
+}
+
+.dark-black {
+    background-color: black;
+    text-align: center;
+}
+
+.switch-board {
+    background-color: #2d7fa2;
+    margin-top: 5px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.off-switch {
+    color: black;
+    background-color: #b80f1e;
+    font-family: "roboto";
+    font-size: 24px;
+    font-weight: bold;
+    width: 98px;
+    height: 45px;
+    border-radius: 9px;
+
+}
+
+.on-switch {
+    color: black;
+    background-color: #2eb838;
+    font-family: "roboto";
+    font-size: 24px;
+    font-weight: bold;
+    width: 98px;
+    height: 45px;
+    border-radius: 9px;
+}
+
+.switch-status {
+    color: white;
+}
